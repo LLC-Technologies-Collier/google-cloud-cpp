@@ -3,7 +3,7 @@ Section: libs
 Priority: optional
 Maintainer: C.J. Collier <cjac@google.com>
 Build-Depends: debhelper-compat (= 13), dh-cmake, cmake, ninja-build, libcurl4-openssl-dev, libssl-dev, zlib1g-dev, libgrpc++-dev, libgrpc-dev, protobuf-compiler, libprotobuf-dev, nlohmann-json3-dev, libabsl-dev
-Standards-Version: 4.6.2
+Standards-Version: 4.7.2
 
 Package: libgoogle-cloud-cpp2
 Architecture: any
@@ -13,7 +13,7 @@ Description: Google Cloud C++ Client Libraries
 
 Package: libgoogle-cloud-cpp-dev
 Architecture: any
-Depends: libgoogle-cloud-cpp2 (= ${binary:Version}), libabsl-dev
+Depends: libgoogle-cloud-cpp2 (= ${binary:Version}), libabsl-dev, ${misc:Depends}
 Description: Google Cloud C++ Client Libraries (Development Files)
  This package contains the headers and other files needed to develop
  applications using google-cloud-cpp.
