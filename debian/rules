@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+export DH_VERBOSE = 1
+
+%:
+	dh $@ --with cmake
+
+override_dh_auto_configure:
+	dh_auto_configure -- 
+		-DCMAKE_INSTALL_PREFIX=/usr 
+		-DCMAKE_BUILD_TYPE=Release 
+		-DGOOGLE_CLOUD_CPP_ENABLE_WERROR=OFF 
+		-DBUILD_TESTING=OFF 
+		-DUSE_VENDORED_ABSEIL=OFF
