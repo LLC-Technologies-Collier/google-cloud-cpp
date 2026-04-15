@@ -1,5 +1,5 @@
-google-cloud-cpp (0.1~git) unstable; urgency=medium
+google-cloud-cpp (3.4.0-1) unstable; urgency=medium
 
-  * Initial release.
+  * Initial release. (Closes: #XXXXXX)
 
- -- C.J. Collier <cjac@google.com>  Tue, 14 Apr 2026 00:00:00 +0000
+ -- C.J. Collier <cjac@google.com>  Wed, 15 Apr 2026 00:00:00 +0000
